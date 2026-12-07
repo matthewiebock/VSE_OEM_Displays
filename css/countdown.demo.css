@@ -1,0 +1,87 @@
+﻿body {
+    font-family: 'Trebuchet MS', 'Lucida Grande', Verdana, Arial, Sans-Serif;
+}
+
+#content {
+    position: absolute;
+    right: 10px;
+    bottom: -10px;
+    width: auto;
+    z-index: 1000;
+}
+
+/* COUNTDOWN - Inspiration http://fff.cmiscm.com/#!/section/flipclock */
+/* ----------------------------------------------------------------------------------------- */
+/* COUNTDOWN-ALT-1 */
+/* ----------------------------------------------------------------------------------------- */
+.alt-1 {
+    margin: 1px;
+}
+
+.countdown-alt-1 {
+    display: block;
+    font-size: 0; /* Hack for inline and inline-block extra markup generated spaces */
+    color: #f00;
+}
+
+    .countdown-alt-1 .item {
+        position: relative;
+    }
+
+    .countdown-alt-1 .hh-1,
+    .countdown-alt-1 .hh-2 {
+        color: transparent;
+    }
+
+    .countdown-alt-1 .dd,
+    .countdown-alt-1 .mm-1,
+    .countdown-alt-1 .mm-2,
+    .countdown-alt-1 .ss-1,
+    .countdown-alt-1 .ss-2 {
+        font-family: 'Righteous', cursive;
+        background: #111;
+        border-radius: 10px;
+        border-style: solid;
+        border-color: white;
+        border-width: 3px;
+        display: inline-block;
+        font-size: 30px;
+        margin: 1px 2px;
+        min-width: 20px;
+        text-align: center;
+    }
+
+    .countdown-alt-1 .hh-1,
+    .countdown-alt-1 .hh-2 {
+        color: transparent;
+    }
+
+    .countdown-alt-1 .mm-1,
+    .countdown-alt-1 .mm-2,
+    .countdown-alt-1 .ss-1,
+    .countdown-alt-1 .ss-2 {
+        width: 40px;
+        max-width: 40px;
+    }
+
+
+    .countdown-alt-1 .label {
+        color: transparent;
+        font-style: italic;
+        text-transform: capitalize;
+        /*background: #F6F6F6;*/
+        border-radius: 5px;
+        font-size: 12px;
+        margin: 1px 2px;
+        padding: 2px 2px;
+        position: absolute;
+        left: 0;
+        bottom: -34px;
+    }
+
+    .countdown-alt-1 .separator-dd,
+    .countdown-alt-1 .separator {
+        color: #000;
+        font-size: 40px;
+        position: relative;
+    }

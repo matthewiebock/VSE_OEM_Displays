@@ -1,0 +1,157 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Links Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fafafa;
+            color: #1a1a1a;
+            min-height: 100vh;
+            padding: 4rem 2rem;
+        }
+
+        .page-title {
+            font-size: 1rem;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #999;
+            margin-bottom: 2.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .group-label {
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #bbb;
+            margin-bottom: 0.5rem;
+        }
+
+        ul {
+            list-style: none;
+            border-top: 1px solid #e8e8e8;
+        }
+
+        li {
+            border-bottom: 1px solid #e8e8e8;
+        }
+
+        a {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 0;
+            text-decoration: none;
+            color: #1a1a1a;
+            font-size: 0.85rem;
+            font-weight: 400;
+            transition: color 0.15s ease;
+        }
+
+            a::after {
+                content: '↗';
+                font-size: 0.7rem;
+                color: #ccc;
+                flex-shrink: 0;
+                margin-left: 0.5rem;
+                transition: color 0.15s ease, transform 0.15s ease;
+            }
+
+            a:hover {
+                color: #000;
+            }
+
+                a:hover::after {
+                    color: #000;
+                    transform: translate(2px, -2px);
+                }
+
+        @media (max-width: 900px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 560px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1 class="page-title">Links</h1>
+
+    <div class="grid">
+
+        <div class="group">
+            <div class="group-label">Group One</div>
+            <ul>
+                <li><a href="dis-ka-OEM_Assembly.aspx" target="_blank">Assembly</a></li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <div class="group-label">Group Two</div>
+            <ul>
+                <li><a href="dis-ka-OEM_Test.aspx" target="_blank">Test</a></li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <div class="group-label">Group Three</div>
+            <ul>
+                <li><a href="dis-ka-OEM_Calibration.aspx" target="_blank">Inventory</a></li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <div class="group-label">Group Four</div>
+            <ul>
+                <li><a href="dis-ka-OEM_Induction.aspx" target="_blank">Induction</a></li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <div class="group-label">Group Four</div>
+            <ul>
+                <li><a href="dis-ka-OEM_Calibration.aspx" target="_blank">Induction</a></li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <div class="group-label">Group Four</div>
+            <ul>
+                <li><a href="dis-ka-OEM_CMMReview.aspx" target="_blank">CMM Review</a></li>
+                <li><a href="dis-ka-OEM_LockwirePreserve.aspx" target="_blank">Lockwire Preserve</a></li>
+            </ul>
+        </div>
+
+        <div class="group">
+            <div class="group-label">Group All</div>
+            <ul>
+                <li><a href="dis-ka-OEM.aspx" target="_blank">All</a></li>
+                <li><a href="dis-ka-OEM-Assemble-db.aspx" target="_blank">Dashboard</a></li>
+            </ul>
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,48 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="OEM_Displays.Master.cs" Inherits="VSE_OEM_Displays.SiteMaster" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="pageHeader" runat="server">
+    <title></title>
+    <link rel="icon" href="data:," />
+    <link href="css/Kansas_OEM_StyleSheet.css" rel="stylesheet" />
+    <link href="css/countdown.demo.css" rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script src="../js/jquery.countdown.js"></script>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+</asp:ContentPlaceHolder>
+</head>
+<body>       
+    <div class = "header">
+        <img class = "background" src="images/background.png" />
+        <img class = "logo" src="images/Monitors Background_1920x110.png" />
+        <asp:ContentPlaceHolder ID="Title" runat="server">
+            
+        </asp:ContentPlaceHolder>
+    </div>
+
+
+    <form id="form1" runat="server">
+        <div id="GridRefresh" class="showData">
+            <asp:ContentPlaceHolder ID="Data" runat="server">
+               
+        
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+
+    <div id="pageFooter" class="footer">
+        <div id="divProgrammer">
+            <span id="a1" style="font-family: HelveticaNeue">Programmed by: Mamdhooh Saadiq</span>
+        </div>
+            <asp:ContentPlaceHolder ID="CountDownTimer" runat="server">
+               
+        
+            </asp:ContentPlaceHolder>
+        <a id="CopyRights" style="font-family: HelveticaNeue">© 2015-2019 VSE Aviation, Inc. All Rights Reserved.</a>
+    </div> 
+
+</body>
+</html>
